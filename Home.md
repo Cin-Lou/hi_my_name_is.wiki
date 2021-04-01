@@ -4,4 +4,4 @@ But nothing comes out when they move their lips
 
 Just a bunch of gibberish
 
-And the mother-rubbish act like they forgot about Dre
+And the OH MY GOD THEY KILLED KENNY!
