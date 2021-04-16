@@ -49,6 +49,15 @@ This framework becomes not only a excellent tool with the above, but also carrie
 
 By applying this tool to our Kenny box we can generate various forms of traffic to improve our simulated environment. It is through the use of GHOSTS that NPC automation can be achieved and produces "life-like" interactions between the virtual machines in the STAN wargame. This also takes out the need of third party and can act as your defacto "puppet-master" in scenarios. the GHOSTS program is directly linked to a Grafana server so that both teachers and students can watch the traffic in a dashboard setting to fit whatever metrics they maybe interested in.
 
+![VirtualBox_Kenny_16_04_2021_18_04_03](https://user-images.githubusercontent.com/72679696/115094502-6ab5db80-9ee3-11eb-900a-6195dae1ac29.png)
+
+## HOW TO GET STARTED
+
+While all of that sounds interesting, how do we go about starting this wargame? Well first you should visit our [STAN Folder on our Google Drive](https://drive.google.com/drive/u/0/folders/1NdzRrPhoNmkNAqpe3LjFO8I-_JOoy8Ic). From there, download the following VM's, (with their respective links), and setup your network according:
+
+1. [Stan (Caldera Red)](https://drive.google.com/file/d/1zTTGEtmWdoy9Z3xntk7rTi30Drq64562/view?usp=sharing)
+
+ great thing about STAN is that it can be played out in two formats: **Scenario** and **RTS Mode**
 +Interested in trying CALDERA? https://github.com/mitre/caldera
 
 +Want to know more about GHOSTS? https://github.com/cmu-sei/GHOSTS
