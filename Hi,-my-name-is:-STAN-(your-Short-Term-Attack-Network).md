@@ -57,15 +57,5 @@ While all of that sounds interesting, how do we go about starting this wargame? 
 
 1. [Stan (Caldera Red)](https://drive.google.com/file/d/1zTTGEtmWdoy9Z3xntk7rTi30Drq64562/view?usp=sharing)
 
- great thing about STAN is that it can be played out in two formats: **Scenario** and **RTS Mode**
-+Interested in trying CALDERA? https://github.com/mitre/caldera
 
-+Want to know more about GHOSTS? https://github.com/cmu-sei/GHOSTS
 
-+Quick Guide on GHOSTS configuration
-https://cylab.be/blog/71/simulate-user-activity-with-the-ghosts-framework-introduction
-
-Link to STAN resources (Boxes, pdf, etc.)- 
-https://drive.google.com/drive/folders/1NdzRrPhoNmkNAqpe3LjFO8I-_JOoy8Ic?usp=sharing
-
-MVP Version 1.0 (Instructions to prep & play in the STAN environment)- https://drive.google.com/file/d/152pQ9RYNwFY4DprF4RCSZw3BA2AQb5G6/view?usp=sharing
