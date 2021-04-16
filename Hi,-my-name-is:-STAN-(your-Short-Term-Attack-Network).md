@@ -36,6 +36,15 @@ It is built on the [MITRE ATT&CK framework](https://attack.mitre.org/) and is an
 
 This framework becomes not only a excellent tool with the above, but also carries various other training/simulated environments to help focus a students specific needs. Maybe you want to work on your red team tactics? By logging into the STAN box and accessing the red team dashboard in CALDERA, the student can begin various complex or simple attacks either within said box or through the STAN network (with "Kenny" as the target). Maybe you want to improve your defense and focus on some blue? By logging into the Dre box and accessing the blue team dashboard in CALDERA, the student can begin simulating various forms of defense within said box or through the STAN network (with "Kenny" as the objective to protect).
 
+
+[GHOSTS](https://github.com/cmu-sei/GHOSTS) is a framework created by Carnegie Mellon University (also the creators of picoCTF and various other popular sources of cyber training). As quoted from their GitHub:
+
+> GHOSTS is a framework for highly-complex, realistic non-player character (NPC) orchestration. It essentially realistically mimics the behavior of the different types of people you might encounter on any array of different typical office or enterprise networks. The system makes it possible for cybersecurity experts to test their skills and realistically train to defend real networks with real NPC players operating on those networks doing the things we might expect them to do: Create documents, access systems, browse the web, click, run commands, and so on.
+
+> As a result of the system checks required in order for NPCs to be situationally aware, GHOSTS also does health reporting for all configured clients on a given instance.
+
+By applying this tool to our Kenny box we can generate various forms of traffic to improve our simulated environment. It is through the use of GHOSTS that NPC automation can be achieved and produces "life-like" interactions between the virtual machines in the STAN wargame. This also takes out the need of third party and can act as your defacto "puppet-master" in scenarios. the GHOSTS program is directly linked to a Grafana server so that both teachers and students can watch the traffic in a dashboard setting to fit whatever metrics they maybe interested in.
+
 +Interested in trying CALDERA? https://github.com/mitre/caldera
 
 +Want to know more about GHOSTS? https://github.com/cmu-sei/GHOSTS
