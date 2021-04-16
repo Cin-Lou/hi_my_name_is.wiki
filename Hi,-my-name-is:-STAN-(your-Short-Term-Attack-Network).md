@@ -1,0 +1,49 @@
+Nowadays everybody wanna talk like they got something to say
+
+But nothing comes out when they move their lips
+
+Just a bunch of gibberish
+And the...**OH MY GOD THEY KILLED KENNY!**
+
+Or at least that's what we think you would hear in the example of a cyber-attack on a popular music label (just being funny here *wink*). In this age of technology, training and understanding of cyber-threats, as well as incidents, should be at a all time high. Sadly, it isn't. If anything cyber-based incidents are at a all time high and the demand on cybersecurity professionals is steadily increasing as the days go by. So how do we prepare for these attacks or # incidents? Well no one is perfect, but practice can get us pretty close to it-in comes STAN. 
+
+# What in the world is STAN?
+STAN, (for Short Term Attack Network), is a wargame/training environment can be created for practical network compromising and defending. This purple-team style environment allows for two sides to act-out a specified goal and generate a simulated response to help prepare cyber-professionals for the incidents they may face. Be it compromising email servers, unleashing RATs, or even complete retrieval of private information, STAN allows for this training to take place in a controlled sandbox with the group determining the ride. This brings us to the next topic: How does it work?
+
+STAN can be broken into three components:
+
+1. A Red-Team Kali VM (named, STAN)
+
+2. A Blue-Team Kali VM (named, Dre)
+
+3. CBMV kali VM (can-be-made-vulnerable-vm named, Kenny)
+
+These three components act as the center piece of any scenario or live engagements that can take place. Each box also comes equipped with a unique feature to help individualize and improve user experience for additional learning. This makes it so that even if a group training can't be initiated, one person can still access any box to help train themselves in a specific environment. This is accomplished through the use of two very important tools: CALDERA and GHOSTS.
+ 
+[CALDERA](https://github.com/mitre/caldera) is a security framework designed for: 
+
+1. > easy, automated adversary emulation via the releasing the of "agents"
+1. > Assisting manual red-team attacks
+1. > easy, automated friendly/defender emulation via the releasing of "defenders"
+1. > Automated, incident response
+
+It is built on the [MITRE ATT&CK framework](https://attack.mitre.org/) and is an active research project at MITRE. As quoted from there GitHub, the framework consists of two components:
+
+> 1. The core system. This is the framework code, consisting of what is available in this repository. Included is an asynchronous command-and-control (C2) 
+>    server with a REST API and a web interface.
+> 2. Plugins. These repositories expand the core framework capabilities and providing additional functionality. Examples include agents, reporting, 
+>    collections of TTPs and more.
+
+This framework becomes not only a excellent tool with the above, but also carries various other training/simulated environments to help focus a students specific needs. Maybe you want to work on your red team tactics? By logging into the STAN box and accessing the red team dashboard in CALDERA, the student can begin various complex or simple attacks either within said box or through the STAN network (with "Kenny" as the target). Maybe you want to improve your defense and focus on some blue? By logging into the Dre box and accessing the blue team dashboard in CALDERA, the student can begin simulating various forms of defense within said box or through the STAN network (with "Kenny" as the objective to protect).
+
++Interested in trying CALDERA? https://github.com/mitre/caldera
+
++Want to know more about GHOSTS? https://github.com/cmu-sei/GHOSTS
+
++Quick Guide on GHOSTS configuration
+https://cylab.be/blog/71/simulate-user-activity-with-the-ghosts-framework-introduction
+
+Link to STAN resources (Boxes, pdf, etc.)- 
+https://drive.google.com/drive/folders/1NdzRrPhoNmkNAqpe3LjFO8I-_JOoy8Ic?usp=sharing
+
+MVP Version 1.0 (Instructions to prep & play in the STAN environment)- https://drive.google.com/file/d/152pQ9RYNwFY4DprF4RCSZw3BA2AQb5G6/view?usp=sharing
