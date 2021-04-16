@@ -36,6 +36,10 @@ It is built on the [MITRE ATT&CK framework](https://attack.mitre.org/) and is an
 
 This framework becomes not only a excellent tool with the above, but also carries various other training/simulated environments to help focus a students specific needs. Maybe you want to work on your red team tactics? By logging into the STAN box and accessing the red team dashboard in CALDERA, the student can begin various complex or simple attacks either within said box or through the STAN network (with "Kenny" as the target). Maybe you want to improve your defense and focus on some blue? By logging into the Dre box and accessing the blue team dashboard in CALDERA, the student can begin simulating various forms of defense within said box or through the STAN network (with "Kenny" as the objective to protect).
 
+ Caldera Red  |  Caldera Blue
+:-----------: | :------------:
+![VirtualBox_STAN (Red Caldera)_16_04_2021_16_53_05](https://user-images.githubusercontent.com/72679696/115093914-67215500-9ee1-11eb-9eec-e63ecfb6f1b0.png) | ![VirtualBox_Dre (Blue Caldera)_16_04_2021_17_12_05](https://user-images.githubusercontent.com/72679696/115094000-a485e280-9ee1-11eb-951f-c7832dab8a83.png)
+
 
 [GHOSTS](https://github.com/cmu-sei/GHOSTS) is a framework created by Carnegie Mellon University (also the creators of picoCTF and various other popular sources of cyber training). As quoted from their GitHub:
 
