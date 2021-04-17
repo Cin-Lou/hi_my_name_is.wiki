@@ -1,1 +1,8 @@
-Welcome to the hi_my_name_is wiki!
+# STAN (Short Term Attack Network)
+
+
+***
+
+* **What is STAN?**
+
+* **Game Modes**
