@@ -61,4 +61,24 @@ While all of that sounds interesting, how do we go about starting this wargame? 
 
 Once your downloads are completed, properly configure your boxes using your preferred hypervisor and make sure your network settings are setup in a safe manner (don't want anything **_nasty_** getting lose on your network; as a added precaution, grab a VPN server so that way things can be properly separated).
 
- 
+We then need to [login](https://github.com/Cin-Lou/hi_my_name_is/blob/main/login.rtf) to each box. To start up the CALDERA dashboard in either Dre or STAN first check to make sure the docker server is up and running. To do this, type the following command in your terminal:
+
+* `docker --version`
+
+From here, if a version output is given then we know the server is up and running (if not, please visit [useful links](https://github.com/Cin-Lou/hi_my_name_is/blob/main/Useful%20Links) to troubleshoot). Our next command will be the following:
+
+* `sudo docker run -p 7010:7010 -p 7011:7011 -p 7012:7012 -p 8888:8888 caldera:server`
+
+this ensures that all ports are properly configured and a link to the caldera dashboard can be established from the localhost via port 8888. the CALDERA server will run and dump the red and blue team username and password (login using the corresponding information based on your box). You should see an ‘All systems ready’ output message, meaning you can now navigate to firefox and type in the following link: http://localhost:8888/ (or http://127.0.0.1:8888). The CALDERA login screen should appear and as long as you input the information that was dumped your ready to hop into the dashboard.
+
+Finally for Kenny, we want to do the following commands to not only check the GHOSTS docker server, but also ensure that we navigate to and properly execute the program:
+
+1. `docker --version
+1.  cd ghosts/
+1.  cd ghosts-client-linux-v3.0
+1.  dotnet ghosts.client.linux.dll`
+
+GHOSTS should now be up and running on Kenny! You can watch the traffic from either wireshark or starting a firefox session with the Grafana portal ready (or search history if tab is not already open).
+
+
+Now, If I do say, we're ready for some fun..
