@@ -81,4 +81,4 @@ Finally for Kenny, we want to do the following commands to not only check the GH
 GHOSTS should now be up and running on Kenny! You can watch the traffic from either wireshark or starting a firefox session with the Grafana portal ready (or search history if tab is not already open).
 
 
-Now, If I do say, we're ready for some fun..
+Now, If I do say, we're ready for some [fun](https://github.com/Cin-Lou/hi_my_name_is/wiki/PICKING-A-MODE:-SCENARIO-&-RTS)..
