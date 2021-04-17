@@ -59,4 +59,6 @@ While all of that sounds interesting, how do we go about starting this wargame? 
 1. [Dre (Caldera Blue)](https://drive.google.com/file/d/1XN-eLGffLUL4mmMkCvuAnFpPZ0RkL1GM/view?usp=sharing)
 1. [Kenny Box](https://drive.google.com/file/d/1n8dwooQzjO67zjzurVkt5w3RfxgtDRIg/view?usp=sharing)
 
-Once your downloads are completed, properly configure your boxes using your preferred hypervisor and make sure your network settings are setup in a safe manner (don't want anything **_nasty_** getting lose on your network; as a added precaution, grab a VPN server so that way things can be properly separated). 
+Once your downloads are completed, properly configure your boxes using your preferred hypervisor and make sure your network settings are setup in a safe manner (don't want anything **_nasty_** getting lose on your network; as a added precaution, grab a VPN server so that way things can be properly separated).
+
+ 
