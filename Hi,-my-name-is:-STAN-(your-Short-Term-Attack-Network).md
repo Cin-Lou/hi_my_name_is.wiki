@@ -56,6 +56,7 @@ By applying this tool to our Kenny box we can generate various forms of traffic 
 While all of that sounds interesting, how do we go about starting this wargame? Well first you should visit our [STAN Folder on our Google Drive](https://drive.google.com/drive/u/0/folders/1NdzRrPhoNmkNAqpe3LjFO8I-_JOoy8Ic). From there, download the following VM's, (with their respective links), and setup your network according:
 
 1. [Stan (Caldera Red)](https://drive.google.com/file/d/1zTTGEtmWdoy9Z3xntk7rTi30Drq64562/view?usp=sharing)
+1. [Dre (Caldera Blue)](https://drive.google.com/file/d/1XN-eLGffLUL4mmMkCvuAnFpPZ0RkL1GM/view?usp=sharing)
+1. [Kenny Box](https://drive.google.com/file/d/1n8dwooQzjO67zjzurVkt5w3RfxgtDRIg/view?usp=sharing)
 
-
-
+Once your downloads are completed, properly configure your boxes using your preferred hypervisor and make sure your network settings are setup in a safe manner (don't want anything **_nasty_** getting lose on your network; as a added precaution, grab a VPN server so that way things can be properly separated). 
