@@ -6,7 +6,7 @@ Just a bunch of gibberish
 
 And the...**OH MY GOD THEY KILLED KENNY!**
 
-Or at least that's what we think you would hear in the example of a "cyber-attack" on popular music label (just being funny here *wink*). 
+Or at least that's what we think you would hear in the example of a "cyber-attack" on a popular music label (just being funny here *wink*). 
 In this age of technology, training and understanding of cyber-threats and incidents, should be at a all time high. Sadly, it isn't. If anything, cyber-based incidents are at a all time high and the demand on cybersecurity professionals is steadily increasing. 
 So how do we prepare for these attacks or incidents? 
 Well, no one is perfect, but practice can get us pretty close to it---in comes **STAN**. 
