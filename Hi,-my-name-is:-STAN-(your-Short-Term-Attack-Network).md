@@ -18,7 +18,7 @@ STAN can be broken into three components:
 
 3. CBMV kali VM (can-be-made-vulnerable-vm named, Kenny)
 
-These three components act as the center piece of any scenario or live engagements that can take place. Each box also comes equipped with a unique feature to help individualize and improve user experience for additional learning. This makes it so that group training, as well as single person training, can access any box to help train themselves in a specific environment and have all tools available for use. This is accomplished through the use of two very important tools: CALDERA and GHOSTS.
+These three components act as the center piece of any scenario or live engagements that can take place. Each box also comes equipped with a unique feature to help individualize and improve user experience for additional learning. This makes it so that group training, as well as single person training, can access any box and have all learning tools available for use. This is accomplished through the use of two very important tools: CALDERA and GHOSTS.
  
 [CALDERA](https://github.com/mitre/caldera) is a security framework designed for: 
 
