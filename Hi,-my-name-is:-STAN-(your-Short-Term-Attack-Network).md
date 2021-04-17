@@ -74,8 +74,11 @@ this ensures that all ports are properly configured and a link to the caldera da
 Finally for Kenny, we want to do the following commands to not only check the GHOSTS docker server, but also ensure that we navigate to and properly execute the program:
 
 `docker --version`
+
 `cd ghosts/`
+
 `cd ghosts-client-linux-v3.0`
+
 `dotnet ghosts.client.linux.dll`
 
 GHOSTS should now be up and running on Kenny! You can watch the traffic from either wireshark or starting a firefox session with the Grafana portal ready (or search history if tab is not already open).
