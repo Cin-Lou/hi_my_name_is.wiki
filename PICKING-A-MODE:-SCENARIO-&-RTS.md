@@ -4,7 +4,7 @@ In the scenario format, two sides are pitted against each other in a guided hack
 
 ### What's the Rules???
 
-Depends on your session! Your groups control the environment and can setup what ever obstacles or clauses needed to deliver effective training. STAN is your oyster! If you've ever played DnD this will seem very natural. If not, it's all good, we have example section of rules AND beginning scenarios to get you started.
+Depends on your session! Your groups control the environment and can setup what ever obstacles or clauses needed to deliver effective training. STAN is your oyster! If you've ever played DnD this will seem very natural. If not, it's all good, we have an [example ](https://github.com/Cin-Lou/hi_my_name_is) section of rules AND beginning scenarios to get you started.
 
 ### Downloading and Uploading a OVA-that takes time, doesn't it?
 
